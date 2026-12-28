@@ -24,7 +24,7 @@ class CowCursor(QWidget):
         self.setGeometry(screen)
 
         self.cow = QPixmap(img_path)
-        self.cow_w = 110
+        self.cow_w = 50
 
         # 粒子参数（复刻你截图里的数值）
         self.birth_rate = 120
@@ -32,7 +32,7 @@ class CowCursor(QWidget):
         self.angle = 45
         self.velocity = 200
         self.y_accel = 40.21
-        self.scale_start = 0.3
+        self.scale_start = 0.15
         self.scale_speed = 4
 
         self.particles = []
